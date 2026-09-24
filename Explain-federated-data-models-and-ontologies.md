@@ -12,7 +12,7 @@ Imagine you and your best friend both have massive toy collections at your own h
 
 ![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/localdataConnectbyCentralOntology.png)
 
-# 2. For a Hiring Manager & Technical Team: Enterprise Architecture
+# 2. For a Technical Team: Enterprise Architecture
 
 When speaking to a professional hiring team, you want to frame this around **data governance**, **cost savings**, and **scalable data integration**.
 
