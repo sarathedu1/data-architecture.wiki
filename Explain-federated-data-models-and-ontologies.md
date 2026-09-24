@@ -2,7 +2,7 @@ It is about how to link data spread across different systems (federated models) 
 
 Here is how you can explain this concept to two completely different audiences.
 
-# 1. For a 10-Year-Old Kid: The Lego & Toy Kingdom
+## 1. For a 10-Year-Old Kid: The Lego & Toy Kingdom
 
 Imagine you and your best friend both have massive toy collections at your own houses. You want to play a game together using all the toys, but your parents won't let you haul your giant boxes over to each other's living rooms.
 
@@ -12,7 +12,7 @@ Imagine you and your best friend both have massive toy collections at your own h
 
 ![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/LocalDataConnectbyCentralOntology.png)
 
-# 2. For a Technical Team: Enterprise Architecture
+## 2. For a Technical Team: Enterprise Architecture
 
 When speaking to a professional hiring team, you want to frame this around **data governance**, **cost savings**, and **scalable data integration**.
 
@@ -26,6 +26,10 @@ When speaking to a professional hiring team, you want to frame this around **dat
 
 ![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/SemanticGraphDataArchitecture.png)
 
-# Direct Comparison: Traditional Centralization vs. Semantic Federation
+## Direct Comparison: Traditional Centralization vs. Semantic Federation
 
-Feature | Traditional Centralization (Data Warehouse/Lake) | Semantic Federation (Federated + Ontology) -- | -- | -- Data Storage | Physically copied and moved to a single location. | Remains at rest in its original system (Source of Truth). Infrastructure Cost | High (Storage duplication, massive compute pipelines). | Low (On-demand compute virtualization layer). Data Latency | Batch-processed (Data is as old as the last ETL run). | Real-time / On-demand query execution. Context & Flexibility | Rigid relational schemas; hard to change. | Semantic Graph; adaptable to changing business rules.
+Feature | Traditional Centralization (Data Warehouse/Lake) | Semantic Federation (Federated + Ontology)
+Data Storage | Physically copied and moved to a single location. | Remains at rest in its original system (Source of Truth). 
+Infrastructure Cost | High (Storage duplication, massive compute pipelines). | Low (On-demand compute virtualization layer).
+Data Latency | Batch-processed (Data is as old as the last ETL run). | Real-time / On-demand query execution. 
+Context & Flexibility | Rigid relational schemas; hard to change. | Semantic Graph; adaptable to changing business rules.
