@@ -14,7 +14,9 @@ Imagine you and your friends want to build the ultimate video game wiki, but eve
 * **Unity Catalog** is the master librarian who knows exactly who owns which notebook and makes sure only trusted friends can read them.
 * **Jobs & Workflows** are robot helpers that automatically check your friends' notebooks every night to update your master index.
 
-> [ Friend A's House ] ----> (Fire Sword) ---\
+```
+[ Friend A's House ] ----> (Fire Sword) ---\
                                             \---> [ Master Rulebook ] ---> "Magic Weapons"
 [ Friend B's House ] ----> (Flame Blade) --/        (Ontology)
 
+```
