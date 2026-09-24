@@ -126,3 +126,11 @@ if result_df:
     result_df.show(limit=10)
 
 ```
+
+### Why this approach is mandatory for Airspace Defence:
+
+* **Deterministic Joins:** The LLM does not guess how to link SAP and Apriso data. The ontology explicitly dictates the join condition (sap_prod.ecc_mara.MATNR = apriso_mes.quality_nc_log.PART_SERIAL_NUM).
+
+* **Security & Governance:** Because the ontology maps directly to the active schemas tracked by Unity Catalog, the generated SQL inherently complies with the row/column level protections established in your environment.
+
+* **Auditability:** The generated query can be saved directly into a metadata table along with the user_query, creating an end-to-end data lineage trail showing exactly why a certain AI inference or report was generated.
