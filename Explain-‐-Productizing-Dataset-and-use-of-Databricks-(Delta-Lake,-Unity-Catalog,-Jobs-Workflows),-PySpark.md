@@ -33,7 +33,7 @@ This diagram illustrates how your specific tech stack orchestrates raw ingestion
 └────────────────────────────────────────────────┘   └───────────────────┘
 ```
 
-#### 2.Deep Dive: What This Means in Your Tech Stack
+#### 2. Deep Dive: What This Means in Your Tech Stack
 
 **A. Designing Federated Ontologies in an A&D Context**
 
