@@ -52,3 +52,12 @@ Because data lives across SAP (financials/procurement) and Apriso (shop-floor ma
 * **Lineage Standards:** In defense, auditability is non-negotiable. Unity Catalog automatically tracks column-level lineage from the moment Apache NiFi lands SAP data into Bronze, all the way to the final ML feature or GenAI vector index.
 
 
+**3. Tangible Deliverables You Will Produce**
+
+To succeed in this role, you will be expected to author specific artifacts that bridge data engineering and domain logic:
+
+* **Ontology Catalogs / Knowledge Graph Schemas:** Documents defining the enterprise nodes (e.g., Aircraft, Assembly, Supplier, Defect) and edges (e.g., has_component, failed_inspection, supplied_by).
+
+* **Semantic Data Dictionaries:** Business-readable catalogs hosted in Unity Catalog that map technical Delta Table columns to concrete semantic definitions so LLMs can interpret them natively.
+
+* **Data Quality & Lineage Matrices:** Automated validation rules applied at the Silver/Gold layer boundaries to prevent "hallucination fuel" (corrupt or unvetted data) from reaching the AI agents.
