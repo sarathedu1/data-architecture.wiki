@@ -28,8 +28,13 @@ When speaking to a professional hiring team, you want to frame this around **dat
 
 ## Direct Comparison: Traditional Centralization vs. Semantic Federation
 
-Feature | Traditional Centralization (Data Warehouse/Lake) | Semantic Federation (Federated + Ontology)
-Data Storage | Physically copied and moved to a single location. | Remains at rest in its original system (Source of Truth). 
-Infrastructure Cost | High (Storage duplication, massive compute pipelines). | Low (On-demand compute virtualization layer).
-Data Latency | Batch-processed (Data is as old as the last ETL run). | Real-time / On-demand query execution. 
-Context & Flexibility | Rigid relational schemas; hard to change. | Semantic Graph; adaptable to changing business rules.
+
+| Feature | Traditional Centralization (Data Warehouse/Lake) | Semantic Federation (Federated + Ontology) |
+| :--- | :--- | :--- |
+| **Data Storage** | Physically copied and moved to a single location. | Remains at rest in its original system (Source of Truth). |
+| **Infrastructure Cost** | High (Storage duplication, massive compute pipelines). | Low (On-demand compute virtualization layer). |
+| **Data Latency** | Batch-processed (Data is as old as the last ETL run). | Real-time / On-demand query execution. |
+| **Context & Flexibility** | Rigid relational schemas; hard to change. | Semantic Graph; adaptable to changing business rules. |
+
+
+
