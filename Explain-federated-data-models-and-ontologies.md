@@ -10,7 +10,7 @@ Imagine you and your best friend both have massive toy collections at your own h
 
 **Ontology:** This is your secret rulebook. At your house, you call a specific toy a "Building Block." At your friend's house, they call it a "Lego." Your rulebook says: "Building Block and Lego mean the exact same thing, and they both connect to Toy Cars." Now, when you say "connect the block," your friend knows exactly what to do.
 
-![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/localdataConnectbyCentralOntology.png)
+![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/LocalDataConnectbyCentralOntology.png)
 
 # 2. For a Technical Team: Enterprise Architecture
 
@@ -24,3 +24,4 @@ When speaking to a professional hiring team, you want to frame this around **dat
 
 **Ontologies:** This goes beyond a rigid database schema or a simple data dictionary. An ontology uses semantic web standards (like RDF, OWL, or Graph databases) to define complex real-world relationships, properties, and constraints between data entities. It translates siloed data into a **standardized**, **context-aware corporate knowledge graph**.
 
+![alt](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/SemanticGraphDataArchitecture.png)
