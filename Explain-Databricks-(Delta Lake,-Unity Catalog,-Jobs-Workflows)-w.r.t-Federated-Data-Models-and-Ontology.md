@@ -34,3 +34,23 @@ In an enterprise environment, this requirement describes building and managing a
 * **Delta Lake:** Serving as the performant, reliable foundation (ACID transactions, time travel, schema enforcement) for managed silver/gold domain tables that sit alongside your federated external tables.
 
 * **Jobs/Workflows:** Orchestrating the end-to-end lineage, automated data profiling, metadata syncs, and semantic graph updates across your hybrid federated storage layers.
+
+### Data Architecture Diagram
+
+```
+
+  [ CONSUMPTION LAYER ]   ──►  BI Tools / AI Models / Knowledge Graphs
+                                       │
+                                       ▼
+  [ SEMANTIC LAYER ]      ──►   [ ONTOLOGY GRAPH ]  (Maps Business Meanings & Rules)
+                                       │
+                                       ▼
+  [ GOVERNANCE & MESH ]   ──►   [ UNITY CATALOG ]   (Lineage, Security, Catalogs)
+                                 /     │      \
+                                /      │       \
+  [ STORAGE & SOURCE ]         ▼       ▼        ▼
+                        ┌──────────┐┌──────────┐┌──────────────────────┐
+                        │Delta Lake││Delta Lake││ Lakehouse Federation │
+                        │ (Sales)  ││(Products)││(External PostgreSQL) │
+                        └──────────┘└──────────┘└──────────────────────┘
+```
