@@ -10,7 +10,5 @@ Imagine you and your best friend both have massive toy collections at your own h
 
 **Ontology:** This is your secret rulebook. At your house, you call a specific toy a "Building Block." At your friend's house, they call it a "Lego." Your rulebook says: "Building Block and Lego mean the exact same thing, and they both connect to Toy Cars." Now, when you say "connect the block," your friend knows exactly what to do.
 
-![alt](
-![](https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/localdataConnectbyCentralOntology.png)
-)
+![alt]((https://github.com/sarathedu1/data-architecture/blob/main/FederatedDataModelsAndOntologies/localdataConnectbyCentralOntology.png)
 
