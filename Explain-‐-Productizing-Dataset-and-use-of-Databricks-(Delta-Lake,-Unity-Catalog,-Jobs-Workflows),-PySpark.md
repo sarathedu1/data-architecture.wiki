@@ -52,7 +52,7 @@ Because data lives across SAP (financials/procurement) and Apriso (shop-floor ma
 * **Lineage Standards:** In defense, auditability is non-negotiable. Unity Catalog automatically tracks column-level lineage from the moment Apache NiFi lands SAP data into Bronze, all the way to the final ML feature or GenAI vector index.
 
 
-**3. Tangible Deliverables You Will Produce**
+### 3. Tangible Deliverables You Will Produce**
 
 To succeed in this role, you will be expected to author specific artifacts that bridge data engineering and domain logic:
 
