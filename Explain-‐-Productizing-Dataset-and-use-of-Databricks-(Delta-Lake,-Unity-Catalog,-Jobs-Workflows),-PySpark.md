@@ -33,7 +33,7 @@ This diagram illustrates how your specific tech stack orchestrates raw ingestion
 └────────────────────────────────────────────────┘   └───────────────────┘
 ```
 
-**2.Deep Dive: What This Means in Your Tech Stack
+**2.Deep Dive: What This Means in Your Tech Stack**
 
 **A. Designing Federated Ontologies in an A&D Context**
 
@@ -43,7 +43,7 @@ Because data lives across SAP (financials/procurement) and Apriso (shop-floor ma
 
 * **The GenAI Impact:** When an executive asks a GenAI chatbot, "Which aircraft parts are delayed due to raw material shortages?", a standard Text-to-SQL engine will fail because it doesn't know how SAP tables relate to Apriso tables. Your ontology provides the semantic metadata map that teaches the LLM exactly how to write the correct SQL join across these distinct schemas.
 
-B. Machine Learning Readiness & Feature Ops (Databricks + Unity Catalog)
+**B. Machine Learning Readiness & Feature Ops (Databricks + Unity Catalog)**
 
 * **Clean, Well-Documented Feature Sets:** You will use Databricks Workflows to run PySpark data quality checks (e.g., using Delta Live Tables expectations) to ensure sensor data from aircraft components is within valid thresholds before it hits downstream ML pipelines.
 
