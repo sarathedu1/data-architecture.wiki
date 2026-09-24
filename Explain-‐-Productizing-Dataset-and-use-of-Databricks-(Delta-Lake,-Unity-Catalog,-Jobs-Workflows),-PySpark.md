@@ -2,7 +2,7 @@
 
 In **Aerospace & Defense (A&D)**, productizing data assets means treating data with the same strict quality, safety, and traceability standards as a physical aircraft component. <mark>Your source systems span legacy ERPs (SAP, Oracle), Manufacturing Execution Systems (Apriso), and relational databases (SQL Server, Oracle, PostgreSQL).</mark> By layering a Federated Ontology and Knowledge Graph over Databricks, you bridge the gap between heavy industrial operations and agile GenAI / Agentic workflows (like AI-driven maintenance predictors or automated supply chain routing).
 
-**1. High-Level Target Architecture Blueprint**
+#### 1. High-Level Target Architecture Blueprint
 
 This diagram illustrates how your specific tech stack orchestrates raw ingestion into semantically enriched data products ready for GenAI applications.
 
@@ -33,7 +33,7 @@ This diagram illustrates how your specific tech stack orchestrates raw ingestion
 └────────────────────────────────────────────────┘   └───────────────────┘
 ```
 
-**2.Deep Dive: What This Means in Your Tech Stack**
+#### 2.Deep Dive: What This Means in Your Tech Stack
 
 **A. Designing Federated Ontologies in an A&D Context**
 
@@ -52,7 +52,7 @@ Because data lives across SAP (financials/procurement) and Apriso (shop-floor ma
 * **Lineage Standards:** In defense, auditability is non-negotiable. Unity Catalog automatically tracks column-level lineage from the moment Apache NiFi lands SAP data into Bronze, all the way to the final ML feature or GenAI vector index.
 
 
-### 3. Tangible Deliverables You Will Produce**
+#### 3. Tangible Deliverables You Will Produce
 
 To succeed in this role, you will be expected to author specific artifacts that bridge data engineering and domain logic:
 
