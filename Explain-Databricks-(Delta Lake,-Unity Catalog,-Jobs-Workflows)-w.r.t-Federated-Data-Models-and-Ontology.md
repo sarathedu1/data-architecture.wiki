@@ -54,3 +54,11 @@ In an enterprise environment, this requirement describes building and managing a
                         │ (Sales)  ││(Products)││(External PostgreSQL) │
                         └──────────┘└──────────┘└──────────────────────┘
 ```
+
+### Core Capabilities Expected of Data Professionals:
+
+*  **Federated Query Optimization:** Writing efficient queries across remote Catalogs without causing massive data ingress charges or performance bottlenecks.
+
+*  **Semantic Schema Mapping:** Translating strict relational physical models into object-oriented semantic ontologies within Databricks views or specialized graph frameworks.
+
+*  **Lineage Tracking:** Using Unity Catalog to trace an ontologically mapped entity back to its exact physical federated source for auditability.
