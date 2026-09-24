@@ -25,12 +25,12 @@ Imagine you and your friends want to build the ultimate video game wiki, but eve
 
 In an enterprise environment, this requirement describes building and managing a decentralized, semantic data mesh using the Databricks Lakehouse platform. Instead of physically consolidating all enterprise data into a monolithic data warehouse, you are building a logical, unified semantic layer over heterogeneous, distributed sources.
 
-### Component Breakdown
+**Component Breakdown**
 
-**Data Federation (via Unity Catalog):** Leveraging Unity Catalog's Lakehouse Federation to run performant, secure, cross-source queries directly against external databases (e.g., Snowflake, PostgreSQL, SQL Server) without data duplication or heavy ETL extraction.
+* **Data Federation (via Unity Catalog):** Leveraging Unity Catalog's Lakehouse Federation to run performant, secure, cross-source queries directly against external databases (e.g., Snowflake, PostgreSQL, SQL Server) without data duplication or heavy ETL extraction.
 
-**Ontology & Semantic Modeling:** Designing a logical layer that abstracts physical schemas into business domains, entities, and relationships. It translates raw user_id and cust_no fields across federated sources into a single, cohesive business graph of interconnected graph nodes (e.g., Customer -> Owns -> Product).
+******Ontology & Semantic Modeling:** Designing a logical layer that abstracts physical schemas into business domains, entities, and relationships. It translates raw user_id and cust_no fields across federated sources into a single, cohesive business graph of interconnected graph nodes (e.g., Customer -> Owns -> Product).
 
-**Delta Lake:** Serving as the performant, reliable foundation (ACID transactions, time travel, schema enforcement) for managed silver/gold domain tables that sit alongside your federated external tables.
+******Delta Lake:** Serving as the performant, reliable foundation (ACID transactions, time travel, schema enforcement) for managed silver/gold domain tables that sit alongside your federated external tables.
 
-**Jobs/Workflows:** Orchestrating the end-to-end lineage, automated data profiling, metadata syncs, and semantic graph updates across your hybrid federated storage layers.
+******Jobs/Workflows:** Orchestrating the end-to-end lineage, automated data profiling, metadata syncs, and semantic graph updates across your hybrid federated storage layers.
