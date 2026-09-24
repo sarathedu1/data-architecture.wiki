@@ -50,3 +50,15 @@ This responsibility focuses on designing enterprise-scale semantic layers that a
 
 * **Support AI Agents & Reasoning:** By mapping data as a graph of real-world entities and explicit relationships rather than flat tables, you provide the structural framework needed for neuro-symbolic AI, Retrieval-Augmented Generation (RAG), and agentic workflows to navigate enterprise context without hallucinating.
 
+### Engineering Execution: Machine Learning Readiness & Feature Ops
+
+This involves building the bridge between operational data engineering and downstream data science workflows.
+
+
+| Responsibility | Technical Execution | Value to Data Science |
+| :--- | :--- | :--- |
+| **Clean, Well-Documented Feature Sets** | Define strict schema enforcement, data quality constraints, and open-source documentation (e.g., using dbt docs or catalog metadata). | Cuts down data scientist prep time; eliminates silent schema drift. |
+| **Feature Store Integration** | Publish engineered signals into a centralized registry (e.g., Feast, Databricks Feature Store) for both offline training and online low-latency serving. | Prevents training-serving skew; ensures features are reusable across models. |
+| **Lineage Metadata** | Implement end-to-end tracing (e.g., OpenLineage) to map data transformation steps from source to final ML inference. | Ensures strict auditability, reproducibility, and easy debugging when model predictions degrade. |
+
+
