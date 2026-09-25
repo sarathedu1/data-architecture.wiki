@@ -1,12 +1,11 @@
 Welcome to the data-architecture wiki!
+[1. Federated-data-models-and-Ontologies](https://github.com/sarathedu1/data-architecture/wiki/1.-Explain-%E2%80%90-Federated-data-models-and-Ontologies)
+[2. Designing-operationalizing-ontologies-and-ability-to-probe-for-and-understand-core-customer-needs](https://github.com/sarathedu1/data-architecture/wiki/2.-Explain-%E2%80%90-Designing-operationalizing-ontologies-and-ability-to-probe-for-and-understand-core-customer-needs-as-opposed-to-surface%E2%80%90level-needs)
+[3. Ensure-models-deliver-clean-well-documented-feature-sets-lineage-meta-data](https://github.com/sarathedu1/data-architecture/wiki/3.-Explain-%E2%80%90-Ensure-models-deliver-clean,-well%E2%80%91documented-feature-sets,-lineage-meta-data-for-machine%E2%80%91learning-pipelines)
+[4. Databricks-(DeltaLake,-UnityCatalog,-Jobs-Workflows)-w.r.t-Federated-Data-Models-and-Ontology](https://github.com/sarathedu1/data-architecture/wiki/4.-Explain-%E2%80%90-Databricks-(Delta%E2%80%AFLake,-Unity%E2%80%AFCatalog,-Jobs-Workflows)-w.r.t-Federated-Data-Models-and-Ontology)
 
-https://github.com/sarathedu1/data-architecture/wiki/1.-Explain-%E2%80%90-Federated-data-models-and-Ontologies
 
-https://github.com/sarathedu1/data-architecture/wiki/2.-Explain-%E2%80%90-Designing-operationalizing-ontologies-and-ability-to-probe-for-and-understand-core-customer-needs-as-opposed-to-surface%E2%80%90level-needs
 
-https://github.com/sarathedu1/data-architecture/wiki/3.-Explain-%E2%80%90-Ensure-models-deliver-clean,-well%E2%80%91documented-feature-sets,-lineage-meta-data-for-machine%E2%80%91learning-pipelines
-
-https://github.com/sarathedu1/data-architecture/wiki/4.-Explain-%E2%80%90-Databricks-(Delta%E2%80%AFLake,-Unity%E2%80%AFCatalog,-Jobs-Workflows)-w.r.t-Federated-Data-Models-and-Ontology
 
 https://github.com/sarathedu1/data-architecture/wiki/5.-Explain-%E2%80%90-Productizing-Dataset-and-use-of-Databricks-(Delta-Lake,-Unity-Catalog,-Jobs-Workflows),-PySpark
 
