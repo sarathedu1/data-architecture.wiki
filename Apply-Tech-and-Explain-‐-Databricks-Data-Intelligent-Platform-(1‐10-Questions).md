@@ -1,5 +1,12 @@
 **Databricks Intelligence Platform — 10-Question Quiz**
 
+**Section 1 Objectives:**
+* Understand the core components of the Databricks Data Intelligence Platform, such as its
+architecture, Delta Lake, and Unity Catalog.
+* Understand Databricks Data Intelligence Platform’s compute services, including their
+characteristics, limitations, and cost models, and select the most suitable option for each
+workload use case.
+
 1. A data engineering team needs a governed, shared foundation for data assets used by both data engineering and analytics workloads. Which combination of Databricks components is most directly relevant to the objective covering the core components of the Databricks Data Intelligence Platform?
 
 *    `A. Delta Lake and Unity Catalog`
@@ -8,32 +15,32 @@
 *    `D. Lakeflow Jobs and Databricks CLI`
 
 2. Which statement best matches the first objective "Understand the main building blocks of the Databricks Data Intelligence Platform—including its architecture, Delta Lake, and Unity Catalog—and how they fit together"?
-   A. Understand platform architecture, Delta Lake, and Unity Catalog as core components.
-   B. Diagnose data skew and disk spilling from Spark UI stage metrics.
-   C. Configure job schedules, file-arrival triggers, and table-update triggers.
-   D. Use Auto Loader schema evolution to ingest files into governed tables.
+*    `A. Understand platform architecture, Delta Lake, and Unity Catalog as core components.`
+*    `B. Diagnose data skew and disk spilling from Spark UI stage metrics.`
+*    `C. Configure job schedules, file-arrival triggers, and table-update triggers.`
+*    `D. Use Auto Loader schema evolution to ingest files into governed tables.`
 
 3. According to the Section 1 objectives, which topics are explicitly included in understanding the core components of the Databricks Data Intelligence Platform? Select all that apply.
-   A. Lakeflow Jobs control-flow branching
-   B. Platform architecture
-   C. Unity Catalog
-   D. Delta Lake
+*    `A. Lakeflow Jobs control-flow branching`
+*    `B. Platform architecture`
+*    `C. Unity Catalog`
+*    `D. Delta Lake`
 
 4. A data engineer is choosing a Databricks compute service for a particular workload. Which set of considerations is explicitly called out by the Section 1 compute objective?
-   A. Characteristics, limitations, and cost models
-   B. Only Spark SQL syntax and DataFrame transformations
-   C. Only the number of notebooks and Git branches
-   D. Only schema evolution and checkpoint configuration
+*    `A. Characteristics, limitations, and cost models`
+*    `B. Only Spark SQL syntax and DataFrame transformations`
+*    `C. Only the number of notebooks and Git branches`
+*    `D. Only schema evolution and checkpoint configuration`
 
 5. A team has two possible Databricks compute services for a workload. The engineer is asked to determine which option is most suitable rather than simply identify whether both can run the workload. Which capability is being tested?
-   A. Writing PySpark joins
-   B. Selecting compute based on workload use case
-   C. Creating pull requests in Git folders
-   D. Configuring Unity Catalog privileges
+*    `A. Writing PySpark joins`
+*    `B. Selecting compute based on workload use case`
+*    `C. Creating pull requests in Git folders`
+*    `D. Configuring Unity Catalog privileges`
 
 6. The Section 1 compute objective requires understanding compute-service characteristics, limitations, and cost models.
-   True
-   False
+*    `True`
+*    `False`
 
 7. Which scenario most directly tests the second Section 1 objective?
    A. Choosing between scheduled and file-arrival job triggers
