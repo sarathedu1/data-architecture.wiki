@@ -1,11 +1,10 @@
 **Databricks Intelligence Platform — 10-Question Quiz**
 
 **Section 1 Objectives:**
-* Understand the core components of the Databricks Data Intelligence Platform, such as its
-architecture, Delta Lake, and Unity Catalog.
-* Understand Databricks Data Intelligence Platform’s compute services, including their
-characteristics, limitations, and cost models, and select the most suitable option for each
-workload use case.
+
+* `Understand the core components of the Databricks Data Intelligence Platform, such as its architecture, Delta Lake, and Unity Catalog.`
+* `Understand Databricks Data Intelligence Platform’s compute services, including their characteristics, limitations, and cost models, and select the most suitable option for each workload use case.`
+
 
 1. A data engineering team needs a governed, shared foundation for data assets used by both data engineering and analytics workloads. Which combination of Databricks components is most directly relevant to the objective covering the core components of the Databricks Data Intelligence Platform?
 
@@ -43,20 +42,20 @@ workload use case.
 *    `False`
 
 7. Which scenario most directly tests the second Section 1 objective?
-   A. Choosing between scheduled and file-arrival job triggers
-   B. Choosing between inner join and left join for a DataFrame
-   C. Choosing between managed and external Unity Catalog tables
-   D. Comparing available compute services for a workload while considering limitations and cost
+*    `A. Choosing between scheduled and file-arrival job triggers`
+*    `B. Choosing between inner join and left join for a DataFrame`
+*    `C. Choosing between managed and external Unity Catalog tables`
+*    `D. Comparing available compute services for a workload while considering limitations and cost`
 
 8. Which statement is most consistent with the scope of Section 1 rather than a later section of the exam guide?
-   A. Understanding Delta Lake, Unity Catalog, platform architecture, and compute-service selection
-   B. Building Silver tables and applying data-quality checks
-   C. Using branching and looping in Lakeflow Jobs
-   D. Applying row-level security and column masking
+*    `A. Understanding Delta Lake, Unity Catalog, platform architecture, and compute-service selection`
+*    `B. Building Silver tables and applying data-quality checks`
+*    `C. Using branching and looping in Lakeflow Jobs`
+*    `D. Applying row-level security and column masking`
 
 9. The Section 1 objectives require detailed knowledge of Lakeflow Jobs control flows such as retries, branching, and looping.
-   True
-   False
+*    `True`
+*    `False`
 
 10. The exam guide says the compute-services objective asks candidates to select the most suitable option for each workload use case. What does this imply candidates should be able to do?
    A. Relate workload requirements to compute-service characteristics, limitations, and cost
