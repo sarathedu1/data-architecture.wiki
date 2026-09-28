@@ -59,33 +59,35 @@
 *    `False`
 
 10. The exam guide says the compute-services objective asks candidates to select the most suitable option for each workload use case. What does this imply candidates should be able to do?
-   A. Relate workload requirements to compute-service characteristics, limitations, and cost
-   B. Use the same compute service for every type of workload
-   C. Use only the least expensive compute option for every workload
-   D. Memorize every Databricks service without considering workload requirements
+*    `A. Relate workload requirements to compute-service characteristics, limitations, and cost`
+*    `B. Use the same compute service for every type of workload`
+*    `C. Use only the least expensive compute option for every workload`
+*    `D. Memorize every Databricks service without considering workload requirements`
 
 
 **Quick explanations**
-A — Delta Lake and Unity Catalog
-Both are explicitly named in the guide's objective covering the platform's core components.
-A — Understand platform architecture, Delta Lake, and Unity Catalog
-This directly reflects the first objective.
-A, B, C — Platform architecture, Delta Lake, Unity Catalog
-These are the three areas explicitly named in the first objective.
-A — Characteristics, limitations, and cost models
-These are specifically identified in the compute-services objective.
-A — Selecting compute based on workload use case
-The objective specifically says to select the most suitable compute option for each workload.
-True
-The guide explicitly requires understanding compute-service characteristics, limitations, and cost models.
-A — Comparing available compute services for a workload while considering limitations and cost
-That directly tests the second Section 1 objective.
-A — Understanding Delta Lake, Unity Catalog, platform architecture, and compute-service selection
-Those topics collectively cover the two Section 1 objectives.
-False
-Retries, branching, and looping are objectives under Section 4: Working with Lakeflow Jobs, not Section 1.
-A — Relate workload requirements to compute-service characteristics, limitations, and cost
-That's the practical application of the compute-selection objective.
+
+* A — Delta Lake and Unity Catalog
+* Both are explicitly named in the guide's objective covering the platform's core components.
+* A — Understand platform architecture, Delta Lake, and Unity Catalog
+* This directly reflects the first objective.
+* A, B, C — Platform architecture, Delta Lake, Unity Catalog
+* These are the three areas explicitly named in the first objective.
+* A — Characteristics, limitations, and cost models
+* These are specifically identified in the compute-services objective.
+* A — Selecting compute based on workload use case
+* The objective specifically says to select the most suitable compute option for each workload.
+* True
+* The guide explicitly requires understanding compute-service characteristics, limitations, and cost models.
+* A — Comparing available compute services for a workload while considering limitations and cost
+* That directly tests the second Section 1 objective.
+* A — Understanding Delta Lake, Unity Catalog, platform architecture, and compute-service selection
+* Those topics collectively cover the two Section 1 objectives.
+* False
+* Retries, branching, and looping are objectives under Section 4: Working with Lakeflow Jobs, not Section 1.
+* A — Relate workload requirements to compute-service characteristics, limitations, and cost
+* That's the practical application of the compute-selection objective.
 
 **Score key:**
+
 A, A, ABC, A, A, True, A, A, False, A.
